@@ -1,9 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head><script>(function(){var d=new Date(),y=d.getFullYear(),m=d.getMonth(),z='',R=document.documentElement.dataset;try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}
+var C=/Kolkata|Calcutta/.test(z)?'in':/Karachi/.test(z)?'pk':/Dhaka|Dacca/.test(z)?'bd':/Istanbul/.test(z)?'tr':/^(US\/|Pacific\/Honolulu|America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Anchorage|Detroit|Boise|Juneau|Indiana|Kentucky|North_Dakota))/.test(z)?'us':'';
+var E=[['christmas','12-25','in pk bd us'],['newyear','1-1','in pk bd tr us'],['republic','1-26','in'],['india','8-15','in'],['pakistan','8-14','pk'],['bangladesh','3-26','bd'],['bangladesh','12-16','bd'],['turkey','10-29','tr'],['usa','7-4','us'],['eid','2027-3-10','in pk bd tr'],['adha','2027-5-17','in pk bd tr'],['holi','2027-3-23','in'],['boishakh','4-14','bd'],['rakhi','2027-8-17','in'],['dussehra','2027-10-9','in bd'],['diwali','2027-10-29','in']];
+var today=Date.UTC(y,m,d.getDate()),f='',best=9,days=0;
+E.forEach(function(e){if(!C||e[2].indexOf(C)<0)return;var p=e[1].split('-').map(Number);(p.length===3?[p[0]]:[y,y+1]).forEach(function(yy){var n=p.slice(-2),k=Math.round((Date.UTC(yy,n[0]-1,n[1])-today)/864e5);
+if(k<=3&&k>=-1&&Math.abs(k)<best){best=Math.abs(k);f=e[0];days=k}})});
+var h=location.hash,a=h.match(/(winter|rain|normal)/),b=h.match(/(christmas|newyear|republic|india|pakistan|bangladesh|turkey|usa|eid|adha|holi|boishakh|rakhi|dussehra|diwali)/);
+R.mode=window.MODE||(a?a[1]:(m>=10||m<=1)?'winter':(m>=5&&m<=8)?'rain':'normal');
+if(window.FEST){f=window.FEST;days=0}else if(b){f=b[1];days=0}
+if(f&&f!=='none'){R.fest=f;R.days=days}})();</script>
+
 <meta charset="utf-8">
 <title>FANO Policy 2027</title>
-<meta name="claude:search" content="FANO Policy 2027 page: Host Policy with basic share and bonus and withdrawal table, S-Host Fixed Salary table with frame and tag images for 25 levels, and Agency Policy commission. Purple and gold premium design with popup calculator and WhatsApp support.">
+<meta name="claude:search" content="FANO Policy 2027 page: Host Policy with basic share, timing bonus and withdrawal table, S-Host Fixed Salary table with frame and tag images for 25 levels, and Agency Policy commission. Purple and gold premium design with popup calculator and WhatsApp support.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap">
@@ -276,7 +286,42 @@ label{margin:18px 0 6px;font-size:.62rem;letter-spacing:.2em}
 .nt{margin-top:12px}
 .lvl{margin-top:16px}
 </style>
-</head>
+<style>
+html[data-mode=winter] #bub{display:none!important}
+html,body{overflow-x:hidden}
+main,main h2,main h3,main h4,main p,.hero,footer,main .c,main .notes,.dis,.hint{text-align:center!important}
+main h2,main h3,main h4,main p,main li,.hero h1,.hero p{overflow-wrap:anywhere;text-wrap:balance}
+main ol,main ul{list-style-position:inside;padding-left:0!important}
+main .c>*,main .ex{margin-left:auto;margin-right:auto}
+main table{width:100%!important;min-width:0!important;margin:auto}
+main th,main td{text-align:center!important;vertical-align:middle;white-space:normal!important;overflow-wrap:break-word}
+main .tw{max-width:100%;margin-left:auto;margin-right:auto}
+main img{max-width:100%;height:auto}
+@media(max-width:1024px){main{padding-left:16px;padding-right:16px}}
+@media(max-width:700px){main{padding-left:8px;padding-right:8px}main th{font-size:9px!important;letter-spacing:0!important;padding:9px 2px!important;text-transform:none}main td{font-size:11px!important;padding:9px 2px!important;letter-spacing:-.02em}main td img{max-width:52px!important}main .pc{padding:3px 8px}.hint.sw{display:none!important}.hero h1{font-size:clamp(1.7rem,9vw,2.6rem)!important}}
+@media(max-width:380px){main th{font-size:8px!important}main td{font-size:10px!important}}
+#snowfx{position:fixed;left:0;top:0;width:100%;height:100vh;height:100dvh;pointer-events:none;z-index:15}
+</style><style>
+html[data-mode=winter] body{background:#071a33!important}
+html[data-mode=winter] body::before{background:radial-gradient(900px 520px at 20% -5%,#2a6c9e,transparent 65%),radial-gradient(800px 560px at 90% 20%,#1b4b7a,transparent 65%),linear-gradient(#0b2747,#06142a)!important}
+html[data-mode=winter] nav{background:rgba(6,22,44,.92)!important}
+html[data-mode=winter] header.hero{background:transparent!important}
+html[data-mode=winter] main .c,html[data-mode=winter] main .notes{background:linear-gradient(170deg,#163d66,#0d2646)!important;border-color:rgba(200,235,255,.28)!important;border-top:3px solid #e8f6ff!important}
+html[data-mode=winter] main .tw{background:#0c2342!important;border:1px solid rgba(200,235,255,.3)!important;border-top:4px solid #e8f6ff!important}
+html[data-mode=winter] main th{background:#1b5a8c!important;color:#fff!important}
+html[data-mode=winter] main td{background:#0c2342!important;color:#e6f3ff!important}
+html[data-mode=winter] main tbody tr:nth-child(even) td{background:#112d50!important}
+html[data-mode=winter] main td.u,html[data-mode=winter] main .sh small{color:#9fdcff!important}
+html[data-mode=winter] footer{padding-bottom:110px!important}
+</style><style>
+main .tw{overflow-x:auto!important;-webkit-overflow-scrolling:touch}
+main th,main td{white-space:nowrap!important;overflow-wrap:normal!important}
+main table.bs th{white-space:normal!important}
+main td .fi{height:80px!important;width:80px!important;max-width:none!important;margin:auto}
+main td .ti{height:auto!important;width:120px!important;max-width:none!important;margin:auto}
+html[data-mode=winter] main .c,html[data-mode=winter] main .tw{border-top:1px solid rgba(220,242,255,.45)!important}
+@media(max-width:700px){main table.wide{min-width:640px!important}main th{font-size:10px!important;padding:10px 9px!important}main td{font-size:12.5px!important;padding:11px 9px!important}main table.bs th,main table.bs td{padding:10px 4px!important}}
+</style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <linearGradient id="cb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a5f80"/><stop offset="1" stop-color="#1e2036"/></linearGradient>
@@ -300,14 +345,14 @@ label{margin:18px 0 6px;font-size:.62rem;letter-spacing:.2em}
 <main class="w">
 <section id="rev"><div class="sh rv"><small>Section 01</small><h2>HOST POLICY</h2></div>
 <h4 class="sub rv">Host Basic Share</h4>
-<div class="tw sm rv"><table class="bs"><thead><tr><th>Personal Gift Share</th><th>Timing Bonus (4D 10H)</th><th>Room Bonus</th></tr></thead><tbody><tr><td><span class="pc big">100%</span></td><td><span class="pc big">40%</span></td><td><span class="pc big">15%</span></td></tr></tbody></table></div>
+<div class="tw sm rv"><table class="bs"><thead><tr><th>Personal Gift Share</th><th>Timing Bonus (4D 10H)</th><th>Room Bonus</th></tr></thead><tbody><tr><td><span class="pc big">100%</span></td><td><span class="pc big">40%</span></td><td><span class="pc big">20%</span></td></tr></tbody></table></div>
 <div class="cards" style="margin-top:22px">
 <div class="c rv"><span class="no">No. 01</span><h3 style="margin-top:12px">Personal Gift Share</h3><p>If a host receives 100,000 coins during a broadcast:</p><div class="ex"><span class="f">Gift Share = 100,000 × 100% = 100,000 diamonds.</span></div></div>
-<div class="c rv"><span class="no">No. 02</span><span class="tg">4D 10H</span><h3 style="margin-top:12px">Timing Bonus</h3><p>If a host receives 100,000 coins during a broadcast:</p><div class="ex"><span class="f">Timing Bonus = 100,000 × 40% = 40,000 diamonds.</span></div><p>The host must complete 4 days and 10 hours in a week to qualify for the Timing Bonus.</p></div>
-<div class="c rv"><span class="no">No. 03</span><h3 style="margin-top:12px">Room Bonus</h3><p>A host can receive 15% of the room bonus based on total room income.</p></div>
+<div class="c rv"><span class="no">No. 02</span><span class="tg">4D 10H</span><h3 style="margin-top:12px">Timing Bonus</h3><p>If a host receives 100,000 coins during a broadcast:</p><div class="ex"><span class="f">Timing Bonus = 100,000 × 40% = 40,000 diamonds.</span></div><p>Completing 4 days and 10 hours in a week is mandatory to receive the Timing Bonus.</p></div>
+<div class="c rv"><span class="no">No. 03</span><h3 style="margin-top:12px">Room Bonus</h3><p>A host can receive 20% of the room bonus based on total room income.</p></div>
 </div>
-<h4 class="sub rv">Host Basic Salary Chart</h4>
-<div class="tw rv"><table><thead><tr><th>Level</th><th>Diamonds Target</th><th>Timing Bonus (40%)</th><th>Room Bonus (15%)</th><th>Total Diamonds</th><th>Host Withdraw Money</th></tr></thead><tbody id="t1b"></tbody></table></div>
+<h4 class="sub rv">Timing Bonus &amp; Withdrawal Table</h4>
+<div class="tw rv"><table><thead><tr><th>Level</th><th>Diamonds Target</th><th>Timing Bonus (40%) · 4D 10H</th><th>Room Bonus (20%)</th><th>Total Diamonds</th><th>Host Withdraw Money</th></tr></thead><tbody id="t1b"></tbody></table></div>
 <p class="hint sw">← Swipe to view the full table →</p>
 <div class="notes rv"><h4>Important Notes</h4><ol><li>Salary calculation rate: <b class="gold">700,000 diamonds = $1</b>.</li><li>Host Cashout Ratio:<ul><li><b>India:</b> 700,000 diamonds = $1 = 95 INR via Seller.</li><li><b>Pakistan:</b> 700,000 diamonds = $1 = 280 PKR via Seller.</li></ul></li></ol></div>
 </section>
@@ -319,7 +364,7 @@ label{margin:18px 0 6px;font-size:.62rem;letter-spacing:.2em}
 
 <section id="agency"><div class="sh rv"><small>Section 03</small><h2>AGENCY POLICY</h2></div>
 <h4 class="sub rv">Agency Commission</h4>
-<div class="tw sm rv" style="max-width:520px;margin:auto"><table><thead><tr><th>Target</th><th>Percentage</th></tr></thead><tbody><tr><td>&lt;50M</td><td><span class="pc">20%</span></td></tr><tr><td>&gt;50M</td><td><span class="pc">25%</span></td></tr></tbody></table></div>
+<div class="tw sm rv" style="max-width:520px;margin:auto"><table><thead><tr><th>Level</th><th>Target</th><th>Percentage</th></tr></thead><tbody><tr><td>Level 1</td><td>Below 80M</td><td><span class="pc">15%</span></td></tr><tr><td>Level 2</td><td>80M – 200M</td><td><span class="pc">20%</span></td></tr><tr><td>Level 3</td><td>Above 200M</td><td><span class="pc">25%</span></td></tr></tbody></table></div>
 <p class="dis rv">“All rights regarding the interpretation of this policy belong to Fano Official.”</p>
 </section>
 
@@ -337,17 +382,18 @@ label{margin:18px 0 6px;font-size:.62rem;letter-spacing:.2em}
 <div id="pH"><div class="bar" aria-hidden="true"><i class="b1" id="b1"></i><i class="b2" id="b2"></i><i class="b3" id="b3"></i></div>
 <div class="rw">
 <div class="r"><span><i class="dt d1"></i>Personal Gift Share · 100%</span><span class="vv"><span id="g">0</span><u id="gU">$0.00</u></span></div>
-<div class="r"><span><i class="dt d2"></i>Timing Bonus · 40%</span><span class="vv"><span id="h">0</span><u id="hU">$0.00</u></span></div>
-<div class="r"><span><i class="dt d3"></i>Room Bonus · 15%</span><span class="vv"><span id="rb">0</span><u id="rbU">$0.00</u></span></div>
+<div class="r"><span><i class="dt d2"></i>Timing Bonus · 40% (4D 10H mandatory)</span><span class="vv"><span id="h">0</span><u id="hU">$0.00</u></span></div>
+<div class="r"><span><i class="dt d3"></i>Room Bonus · 20%</span><span class="vv"><span id="rb">0</span><u id="rbU">$0.00</u></span></div>
 <div class="r"><span><i class="dt d4"></i>S-Host Fixed Salary<em id="fl"></em></span><span class="vv"><span id="fv">—</span><u id="fvU" hidden></u></span></div>
 <div class="r t"><span>Total Diamonds</span><span class="vv"><span id="tt">0</span><u id="ttU">$0.00</u></span></div></div>
 <div class="ub"><small>Host Withdraw · USD</small><b id="u">$0</b></div></div></div>
 <div id="mA" hidden>
 <label for="at">Agency Target (Diamonds)</label>
-<div class="inw"><input id="at" type="text" inputmode="numeric" placeholder="50,000,000" autocomplete="off"><button class="rs" id="rs3" type="button">Clear</button></div>
+<div class="inw"><input id="at" type="text" inputmode="numeric" placeholder="80,000,000" autocomplete="off"><button class="rs" id="rs3" type="button">Clear</button></div>
 <div class="ch" id="ch3"></div>
-<div class="lvl"><span id="at1">—</span><span id="an">Reach 50,000,000 for 25%</span></div>
-<div class="rw"><div class="r"><span><i class="dt d1"></i>Agency Target</span><span class="vv"><span id="aT">0</span><u id="aTU" hidden>$0.00</u></span></div>
+<div class="lvl"><span id="at1">—</span><span id="an">Reach 80,000,000 for 20%</span></div>
+<div class="rw">
+<div class="r"><span><i class="dt d1"></i>Agency Target</span><span class="vv"><span id="aT">0</span><u id="aTU">$0.00</u></span></div>
 <div class="r"><span><i class="dt d2"></i>Commission Rate</span><span id="aR" class="pc">—</span></div>
 <div class="r t"><span>Agency Commission</span><span class="vv"><span id="aC">0</span><u id="aCU">$0.00</u></span></div></div>
 <div class="ub"><small>Agency Commission · USD</small><b id="aU">$0.00</b></div>
@@ -360,19 +406,19 @@ var FR="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAACq0k
 var $=function(i){return document.getElementById(i)},f=function(n){return Math.round(n).toLocaleString('en-US')},
 usd=function(n){return '$'+(Math.round(n*100)/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})};
 var T1=[9e5,1.35e6,1.8e6,2.25e6,2.7e6,3.6e6,4.5e6,5.4e6,6.3e6,9e6,1.35e7,1.8e7,2.7e7,3.6e7,4.5e7,9e7,1.8e8,3e8],
-U1=['1.99','2.99','3.99','4.98','5.98','7.97','9.96','11.96','13.95','19.93','29.89','39.86','59.79','79.71','99.64','199.29','398.57','664.29'];
-$('t1b').innerHTML=T1.map(function(t,i){return '<tr><td>'+(i+1)+'</td><td>'+f(t)+'</td><td>'+f(t*.4)+'</td><td>'+f(t*.15)+'</td><td>'+f(t*1.55)+'</td><td class="u">$'+U1[i]+'</td></tr>'}).join('');
+U1=['2.06','3.09','4.11','5.14','6.17','8.23','10.29','12.34','14.40','20.57','30.86','41.14','61.71','82.29','102.86','205.71','411.43','685.71'];
+$('t1b').innerHTML=T1.map(function(t,i){return '<tr><td>'+(i+1)+'</td><td>'+f(t)+'</td><td>'+f(t*.4)+'</td><td>'+f(t*.2)+'</td><td>'+f(t*1.6)+'</td><td class="u">$'+U1[i]+'</td></tr>'}).join('');
 var S=[7e6,8.4e6,9.8e6,12.6e6,16.8e6,22.4e6,28e6,42e6,56e6,7e7,8.4e7,1.4e8,1.96e8,2.8e8,3.64e8,5.04e8,7e8,8.4e8,1.12e9,1.4e9,1.96e9,2.8e9,4.2e9,5.6e9,7e9];
 $('t2b').innerHTML=S.map(function(s,i){var x=Math.round(s*12/100);return '<tr><td>'+(i+1)+'</td><td>'+f(s)+'</td><td>'+f(x)+'</td><td class="u">$'+(x/R).toLocaleString('en-US',{minimumFractionDigits:1,maximumFractionDigits:1})+'</td><td><img class="fi" src="'+FR+'" alt="S-Host Frame level '+(i+1)+'"></td><td><img class="ti" src="'+TG+'" alt="S-Host Tag level '+(i+1)+'"></td></tr>'}).join('');
 function mkch(id,L){$(id).innerHTML=L.map(function(t){return '<button data-t="'+t+'">'+(t>=1e6?t/1e6+'M':t/1e3+'K')+'</button>'}).join('')}
 mkch('ch',[9e5,4.5e6,9e6,4.5e7,3e8]);
-mkch('ch3',[2e7,5e7,1e8,5e8]);
+mkch('ch3',[5e7,8e7,2e8,5e8]);
 function acalc(){var v=parseInt($('at').value.replace(/\D/g,'').slice(0,13),10)||0;$('at').value=v?f(v):'';
-var r=v>=5e7?25:20,c=v*r/100;
+var r=v>2e8?25:v>=8e7?20:15,c=v*r/100;
 tw('aT',v,f);tw('aTU',v/R,usd);tw('aC',c,f);tw('aCU',c/R,usd);tw('aU',c/R,usd);
 $('aR').textContent=v?r+'%':'—';
-$('at1').textContent=!v?'—':v>5e7?'Target >50M':v<5e7?'Target <50M':'Target 50M';
-$('an').textContent=v>=5e7?'Top tier · 25%':'Reach 50,000,000 for 25%'}
+$('at1').textContent=!v?'—':v>2e8?'Level 3':v>=8e7?'Level 2':'Level 1';
+$('an').textContent=v>2e8?'Top tier · 25%':v>=8e7?'Above 200M earns 25%':'Reach 80,000,000 for 20%'}
 $('at').oninput=acalc;$('rs3').onclick=function(){$('at').value='';acalc();$('at').focus()};
 $('ch3').onclick=function(e){var t=e.target.dataset.t;if(t){$('at').value=t;acalc()}};
 function setTab(m){document.querySelectorAll('.tb').forEach(function(b){b.classList.toggle('on',b.dataset.m===m)});$('mH').hidden=m!=='h';$('mA').hidden=m!=='a';setTimeout(function(){$(m==='h'?'t':'at').focus()},30)}
@@ -385,8 +431,8 @@ var cur={},RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 function tw(id,to,fm){var from=cur[id]||0,t0=performance.now();cancelAnimationFrame(tw[id]);if(RM||from===to){$(id).textContent=fm(to);cur[id]=to;return}
 (function s(t){var p=Math.min(1,(t-t0)/450),v=from+(to-from)*(1-Math.pow(1-p,3));$(id).textContent=fm(v);cur[id]=v;if(p<1)tw[id]=requestAnimationFrame(s);else cur[id]=to})(t0)}
 function calc(){var v=parseInt($('t').value.replace(/\D/g,'').slice(0,13),10)||0;$('t').value=v?f(v):'';
-tw('g',v,f);tw('gU',v/R,usd);tw('h',v*.4,f);tw('hU',v*.4/R,usd);tw('rb',v*.15,f);tw('rbU',v*.15/R,usd);fx(v);tw('tt',v*1.55,f);tw('ttU',v*1.55/R,usd);tw('u',v*1.55/R,usd);
-$('b1').style.width=v?'64.5%':'0';$('b2').style.width=v?'25.8%':'0';$('b3').style.width=v?'9.7%':'0'}
+tw('g',v,f);tw('gU',v/R,usd);tw('h',v*.4,f);tw('hU',v*.4/R,usd);tw('rb',v*.2,f);tw('rbU',v*.2/R,usd);fx(v);tw('tt',v*1.6,f);tw('ttU',v*1.6/R,usd);tw('u',v*1.6/R,usd);
+$('b1').style.width=v?'62.5%':'0';$('b2').style.width=v?'25%':'0';$('b3').style.width=v?'12.5%':'0'}
 function show(v){$('ov').classList.add('on');if(v!==undefined)$('t').value=v;calc();setTimeout(function(){$('t').focus()},60)}
 document.querySelectorAll('[data-open]').forEach(function(b){b.onclick=function(){show()}});
 $('cl').onclick=function(){$('ov').classList.remove('on')};
@@ -405,5 +451,130 @@ $('sb').onclick=function(){sup(false)};
 window.onhashchange=function(){sup(location.hash==='#support')};
 if(location.hash==='#support')sup(true);
 </script>
+<script>(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var c=document.createElement('canvas');if(document.documentElement.dataset.mode!=='winter')return;c.id='snowfx';c.setAttribute('aria-hidden','true');document.body.appendChild(c);
+var x=c.getContext('2d'),W,H,C=4,P=[],D=[],F=[],L=[],t=0,max,mx=-999,my=-999,vx=0,vy=0,ball=null,balls=[];
+var card=document.querySelector('table.bs');card=card&&card.closest('.tw');
+var dot=document.createElement('canvas');dot.width=dot.height=32;var g=dot.getContext('2d'),r=g.createRadialGradient(16,16,0,16,16,16);
+r.addColorStop(0,'rgba(255,255,255,1)');r.addColorStop(.35,'rgba(248,252,255,.9)');r.addColorStop(1,'rgba(225,240,255,0)');g.fillStyle=r;g.fillRect(0,0,32,32);
+function mk(y){var z=Math.pow(Math.random(),2.6);return{x:Math.random()*W,y:y,z:z,p:Math.random()*6.3,k:Math.random()*4|0,a:Math.random()*6.3,s:(Math.random()-.5)*.05}}
+var FL=[0,1,2,3].map(function(){var c=document.createElement('canvas');c.width=c.height=40;var g=c.getContext('2d');for(var i=0;i<7;i++){var px=20+(Math.random()-.5)*14,py=20+(Math.random()-.5)*14,r=4+Math.random()*7,q=g.createRadialGradient(px,py,0,px,py,r);q.addColorStop(0,'rgba(255,255,255,.95)');q.addColorStop(.55,'rgba(244,250,255,.55)');q.addColorStop(1,'rgba(230,242,255,0)');g.fillStyle=q;g.beginPath();g.arc(px,py,r,0,6.3);g.fill()}return c});
+function fly(px,py,dx,dy,s){if(D.length<500)D.push({x:px,y:py,dx:dx,dy:dy,s:s,a:1})}
+function rough(i){return 1+.28*Math.sin(i*.045)+.18*Math.sin(i*.11+2)+.07*Math.sin(i*.23+1)}
+function size(){var d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);max=W<700?22:40;
+F=[];for(var i=0;i<=W/C+1;i++)F[i]=max*.3;L=[];balls=[];ball=null;P=[];for(var n=0,m=W<700?300:W<1100?480:700;n<m;n++)P.push(mk(Math.random()*H))}
+function add(h,i,a,cap){for(var k=-4;k<=4;k++){var j=i+k;if(j>=0&&j<h.length)h[j]=Math.min(cap,h[j]+a*(1-Math.abs(k)/5))}}
+function blob(px,py,s){x.drawImage(dot,px-s,py-s,s*2,s*2)}
+function heap(h,l,w,base,taper){var n=h.length;function X(i){return l+Math.min(w,i*C)}function Y(i){var e=taper?Math.min(1,i/10,(n-1-i)/10):1;return base-h[i]*rough(i)*Math.max(0,e)}
+function edge(){x.moveTo(X(0),Y(0));for(var i=1;i<n-1;i++)x.quadraticCurveTo(X(i),Y(i),(X(i)+X(i+1))/2,(Y(i)+Y(i+1))/2);x.lineTo(X(n-1),Y(n-1))}
+x.globalAlpha=1;x.save();x.shadowColor='rgba(190,228,255,.55)';x.shadowBlur=14;x.beginPath();edge();x.lineTo(l+w,base+2);x.lineTo(l,base+2);x.closePath();
+var s=x.createLinearGradient(0,base-max*1.3,0,base+2);s.addColorStop(0,'#ffffff');s.addColorStop(.55,'#e4f1fc');s.addColorStop(1,'#a9c9e6');x.fillStyle=s;x.fill();x.restore();
+x.beginPath();edge();x.strokeStyle='rgba(255,255,255,.95)';x.lineWidth=1.5;x.stroke()}
+function burst(b){for(var k=0;k<60;k++){var a=Math.random()*6.3,v=1+Math.random()*7;fly(b.x+Math.cos(a)*b.r*.6,b.y+Math.sin(a)*b.r*.6,Math.cos(a)*v,-Math.abs(Math.sin(a))*v,2+Math.random()*6)}add(F,b.x/C|0,b.r*.5,max);b.dead=1}
+function drawBall(b){x.save();x.globalAlpha=1;x.translate(b.x,b.y);x.shadowColor='rgba(0,20,45,.45)';x.shadowBlur=14;x.shadowOffsetY=5;
+var s=x.createRadialGradient(-b.r*.35,-b.r*.45,b.r*.05,0,0,b.r);s.addColorStop(0,'#fff');s.addColorStop(.65,'#e3f1fc');s.addColorStop(1,'#9fc0df');x.fillStyle=s;x.beginPath();x.arc(0,0,b.r,0,6.3);x.fill();x.restore()}
+function tick(){t+=.016;x.clearRect(0,0,W,H);var gust=Math.pow(Math.max(0,Math.sin(t*.55)),3),wind=.7+Math.sin(t*.23)*.6+gust*3.2,i;
+var R=null;if(card){var b=card.getBoundingClientRect();if(b.top>70&&b.top<H-20){var n=Math.floor((b.width-12)/C)+1;if(L.length!==n){L=[];for(i=0;i<n;i++)L[i]=6}R={l:b.left+6,w:b.width-12,y:b.top+2}}}
+if(R&&Math.random()<.5)add(L,Math.random()*L.length|0,.9,22);
+P.forEach(function(p,i){var py=p.y,vx0=wind*(.4+p.z*1.4)+Math.sin(t*1.7+p.p)*(.3+p.z),vy0=.6+p.z*3.2+Math.sin(t*2.3+p.p)*.2;p.y+=vy0;p.x+=vx0;p.a+=p.s;
+var d=Math.hypot(p.x-mx,p.y-my);if(d<90&&d>0){p.x+=(p.x-mx)/d*(90-d)*.06+vx*.1;p.y+=(p.y-my)/d*(90-d)*.04}
+if(p.x<-20)p.x=W+20;if(p.x>W+20)p.x=-20;
+if(R&&p.x>R.l&&p.x<R.l+R.w){var j=(p.x-R.l)/C|0,top=R.y-L[j]*rough(j);if(py<=top&&p.y>top&&Math.random()<.35){add(L,j,.4+p.z,22);P[i]=mk(-12);return}}
+var f=p.x/C|0;if(p.y>H-(F[f]||0)*rough(f)){add(F,f,.15+p.z*.5,max);P[i]=mk(-12);return}
+var sz=3+p.z*17;x.globalAlpha=p.z>.6?.55:.45+p.z*.7;x.save();x.translate(p.x,p.y);if(gust>.2){var an=Math.atan2(vy0,vx0);x.rotate(an);x.scale(1+gust*.5*p.z,1);x.rotate(p.a-an)}else x.rotate(p.a);x.drawImage(FL[p.k],-sz/2,-sz/2,sz,sz);x.restore()});
+D=D.filter(function(p){p.dy+=.22;p.dx*=.98;p.x+=p.dx;p.y+=p.dy;p.a-=.012;if(p.a<=0||p.y>H)return false;x.globalAlpha=p.a;blob(p.x,p.y,p.s);return true});
+for(i=Math.max(0,((mx-40)/C)|0);i<Math.min(F.length,(mx+40)/C);i++){var sy=H-F[i]*rough(i);if(F[i]>1&&my>sy-22){var cut=Math.min(F[i],4);F[i]-=cut;if(Math.random()<.45)fly(i*C,sy,vx*.2+(Math.random()-.5)*5,-3-Math.random()*6,2+Math.random()*5)}}
+for(i=1;i<F.length-1;i++)F[i]=(F[i-1]+F[i]*10+F[i+1])/12;
+if(R){var on=mx>R.l&&mx<R.l+R.w&&Math.abs(my-R.y)<48;
+if(on){if(!ball){balls.forEach(function(o){if(o.on&&Math.abs(o.x-mx)<o.r+20)ball=o});if(!ball){ball={x:Math.max(R.l+40,Math.min(R.l+R.w-40,mx)),y:R.y,r:4,a:0,vx:0,vy:0,on:1};balls.push(ball);if(balls.length>6)balls.shift()}}
+var j=(mx-R.l)/C|0,got=0;for(i=Math.max(0,j-6);i<Math.min(L.length,j+7);i++){var k=Math.min(L[i],3);L[i]-=k;got+=k}
+var ox=ball.x;ball.x+=(mx-ball.x)*.4;ball.a+=(ball.x-ox)/ball.r;ball.r=Math.min(W<700?24:36,Math.sqrt(ball.r*ball.r+got*1.8))}
+else if(ball){if(mx>-999&&Math.abs(my-R.y)<90&&(mx<=R.l||mx>=R.l+R.w))ball.x=mx<=R.l?R.l:R.l+R.w;ball=null}
+for(i=1;i<L.length-1;i++)L[i]=(L[i-1]+L[i]*10+L[i+1])/12;heap(L,R.l,R.w,R.y,true)}
+heap(F,0,W,H,false);
+balls.forEach(function(b){if(b.on){if(!R){b.dead=1;return}b.y=R.y-b.r*.9;var left=b.x<R.l+b.r*.8,right=b.x>R.l+R.w-b.r*.8;
+if(left||right){b.on=0;b.x=left?R.l-b.r*.4:R.l+R.w+b.r*.4;b.vx=left?-2.5:2.5;b.vy=0;if(ball===b)ball=null}}
+else{b.vy+=.55;b.x+=b.vx;b.y+=b.vy;b.a+=b.vx/b.r;if(b.x<b.r*.5||b.x>W-b.r*.5)b.vx*=-.5;if(b.y>H-b.r-(F[b.x/C|0]||0)*.5){burst(b);return}}
+drawBall(b)});balls=balls.filter(function(b){return!b.dead});
+vx*=.85;vy*=.85;requestAnimationFrame(tick)}
+function move(px,py){if(mx>-999){vx=Math.max(-30,Math.min(30,px-mx));vy=py-my}mx=px;my=py}
+addEventListener('pointermove',function(e){move(e.clientX,e.clientY)},{passive:true});
+addEventListener('touchmove',function(e){move(e.touches[0].clientX,e.touches[0].clientY)},{passive:true});
+function off(){mx=my=-999}addEventListener('touchend',off);document.documentElement.addEventListener('mouseleave',off);
+var lw=innerWidth;addEventListener('resize',function(){if(innerWidth!==lw){lw=innerWidth;size()}});size();tick()})();</script>
+<script>[].forEach.call(document.querySelectorAll('main .tw table'),function(t){if(t.rows[0].cells.length>3)t.classList.add('wide')})</script><style>
+html[data-mode=rain] #bub{display:none!important}
+html[data-mode=rain] body{background:#0b161d!important}
+html[data-mode=rain] body::before{background:radial-gradient(900px 500px at 25% -5%,#3d5a6b,transparent 65%),linear-gradient(#142833,#081217)!important}
+html[data-mode=rain] nav{background:rgba(10,24,32,.93)!important}html[data-mode=rain] header.hero{background:transparent!important}
+html[data-mode=rain] main .c,html[data-mode=rain] main .notes,html[data-mode=rain] main .tw{background:#132a35!important;border-color:rgba(170,215,230,.25)!important}
+html[data-mode=rain] main th{background:#215467!important;color:#fff!important}html[data-mode=rain] main td{background:#112631!important;color:#e3f1f6!important}
+html[data-mode=rain] main tbody tr:nth-child(even) td{background:#162f3c!important}
+#rainfx{position:fixed;left:0;top:0;width:100%;height:100vh;height:100dvh;pointer-events:none;z-index:15}
+</style>
+<style>
+#wish{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:22px;background:var(--bg);overflow:hidden;cursor:pointer;transition:opacity .6s}
+#wish.out{opacity:0;pointer-events:none}#wish>canvas{position:absolute;inset:0;width:100%;height:100%}#wish canvas.flag{width:210px;max-width:80%;height:auto;filter:drop-shadow(0 14px 22px rgba(0,0,0,.6))}
+#wish .card{position:relative;width:min(520px,100%);padding:40px 22px 34px;text-align:center;border-radius:22px;background:var(--card);border:1px solid var(--a);box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 50px -8px var(--a);animation:pop .8s cubic-bezier(.2,1.3,.3,1) both}
+#wish .ico{font-size:70px;line-height:1;filter:drop-shadow(0 0 18px var(--a));animation:bob 1.5s ease-in-out infinite alternate}
+#wish h2{margin:16px 0 10px;font:700 clamp(1.9rem,8vw,3.1rem)/1.2 'Playfair Display',Georgia,serif;color:var(--a);text-shadow:0 3px 18px rgba(0,0,0,.5);animation:up .7s .25s both}
+#wish p{margin:0 auto;max-width:370px;color:#fff;font:400 .98rem/1.65 Inter,system-ui,sans-serif;animation:up .7s .4s both}
+#wish em{display:block;margin-bottom:8px;color:#fff;font:600 .7rem Inter,system-ui,sans-serif;letter-spacing:.25em;text-transform:uppercase;opacity:.8}
+#wish small{display:block;margin-top:22px;color:var(--a);font:700 .7rem Inter,system-ui,sans-serif;letter-spacing:.24em;text-transform:uppercase;animation:up .7s .55s both}
+#wish .bar{position:absolute;left:28px;right:28px;bottom:14px;height:2px;background:var(--a);transform-origin:left;animation:run 3s linear both}
+@keyframes pop{from{opacity:0;transform:scale(.7) translateY(30px)}}@keyframes up{from{opacity:0;transform:translateY(14px)}}@keyframes bob{to{transform:translateY(-8px) scale(1.07)}}@keyframes run{from{transform:scaleX(0)}}
+</style>
+<script>(function(){var R=document.documentElement.dataset,f=R.fest;if(!f)return;
+// title, message, icon, accent, backdrop, card, effect, colours
+var T={diwali:['Happy Diwali','May the festival of lights bring prosperity and happiness to your home.','🪔','#ffc94d','radial-gradient(circle at 50% 60%,#8a3a08,#2a0d04 55%,#0c0402)','linear-gradient(160deg,rgba(120,45,5,.88),rgba(50,8,20,.92))','fire',['#ffd54f','#ff8a1f','#ff4d6d','#fff1b0']],
+holi:['Happy Holi','May your life be full of colour, joy and sweetness.','🎨','#fff','linear-gradient(135deg,#ff2e88,#8b2be2 40%,#0aa8e8 70%,#18c46a)','linear-gradient(150deg,rgba(190,20,120,.85),rgba(70,30,170,.85))','powder',['#ff1f8f','#ffd000','#00d0ff','#3ddc5f','#ff6a00','#a855f7']],
+eid:['Eid Mubarak','May this blessed day bring peace and happiness to you and your family.','🌙','#f5d37a','radial-gradient(circle at 70% 20%,#0f6b56,#04291f 60%,#02120e)','linear-gradient(170deg,rgba(9,88,70,.9),rgba(3,35,28,.94))','stars',['#f5d37a','#fff']],
+adha:['Eid al-Adha Mubarak','Wishing you a blessed Eid filled with peace and generosity.','🕌','#f5d37a','radial-gradient(circle at 30% 20%,#14607a,#062433 60%,#020d14)','linear-gradient(170deg,rgba(12,80,100,.9),rgba(3,28,40,.94))','stars',['#f5d37a','#fff']],
+christmas:['Merry Christmas','May your season be filled with warmth, joy and togetherness.','🎄','#ffe08a','radial-gradient(circle at 50% 30%,#a3122a,#4a0612 60%,#1a0206)','linear-gradient(170deg,rgba(14,90,52,.92),rgba(6,45,28,.95))','snow',['#fff']],
+newyear:['Happy New Year','Wishing you a bright year of growth and success.','🎆','#ffe08a','radial-gradient(circle at 50% 40%,#2b2580,#0b0830 60%,#03020f)','linear-gradient(160deg,rgba(35,28,100,.88),rgba(8,5,35,.93))','fire',['#ffe08a','#7ce7ff','#ff7ac8','#b69bff']],
+dussehra:['Happy Dussehra','May goodness and truth always triumph.','🏹','#ffd25a','radial-gradient(circle at 50% 40%,#c2410c,#6b1506 60%,#220502)','linear-gradient(170deg,rgba(150,40,8,.9),rgba(75,10,10,.94))','petals',['#ff9800','#ffc107','#ff5722']],
+rakhi:['Happy Raksha Bandhan','Celebrating the bond of love and care.','🌸','#ffd3e0','radial-gradient(circle at 50% 30%,#c2185b,#5e0b35 60%,#21031a)','linear-gradient(170deg,rgba(160,25,90,.88),rgba(70,8,50,.93))','petals',['#ff80ab','#ffd54f','#fff']],
+boishakh:['Shubho Noboborsho','Warm wishes for a joyful new year.','🌺','#fff3d6','linear-gradient(160deg,#d7262e,#8c0f16 60%,#3a0407)','linear-gradient(170deg,rgba(190,30,35,.9),rgba(95,8,15,.94))','petals',['#fff','#ffb300','#ff5252']]};
+function nat(title,msg,a,c1,c2,cols){return[title,msg,'✨',a,'linear-gradient(165deg,'+c1+',#070b16 55%,'+c2+')','linear-gradient(170deg,rgba(10,18,40,.82),rgba(5,8,20,.9))','confetti',cols]}
+T.republic=nat('Happy Republic Day','Celebrating unity, pride and the spirit of the nation.','#ffb257','#d9711a','#0f7a2f',['#ff9933','#fff','#138808']);
+T.india=nat('Happy Independence Day','Celebrating freedom, unity and pride.','#ffb257','#d9711a','#0f7a2f',['#ff9933','#fff','#138808']);
+T.pakistan=nat('Happy Independence Day','Celebrating freedom, unity and pride.','#8ff0b4','#0b7a43','#01411c',['#1fae64','#fff']);
+T.bangladesh=nat(R.days&&new Date().getMonth()===2?'Happy Independence Day':'Happy National Day','Celebrating freedom, courage and pride.','#ff8a92','#006a4e','#8f1424',['#f42a41','#1fbf87','#fff']);
+T.turkey=nat('Happy Republic Day','Celebrating unity and national pride.','#ffb3b8','#e30a17','#6d0209',['#e30a17','#fff']);
+T.usa=nat('Happy Independence Day','Celebrating freedom and togetherness.','#fff','#b22234','#24356b',['#ff4b5c','#fff','#5d8bff']);T.usa[6]='fire';
+var t=T[f];if(!t)return;var k=+R.days||0,when=k>0?'Advance wishes · '+k+(k>1?' days':' day')+' to go':k<0?'Hope you had a wonderful celebration':'';
+var w=document.createElement('div');w.id='wish';w.setAttribute('role','dialog');w.style.cssText='--a:'+t[3]+';--bg:'+t[4]+';--card:'+t[5];
+w.innerHTML='<canvas></canvas><div class="card"><div class="ico">'+t[2]+'</div><h2>'+t[0]+'</h2>'+(when?'<em>'+when+'</em>':'')+'<p>'+t[1]+'</p><small>Warm wishes · Team Fano Official</small><div class="bar"></div></div>';
+document.body.appendChild(w);
+var FLAGS={"republic": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQ4MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgaWQ9ImZsYWctaWNvbnMtaW4iIHZpZXdCb3g9IjAgMCA2NDAgNDgwIj4KICA8cGF0aCBmaWxsPSIjZjkzIiBkPSJNMCAwaDY0MHYxNjBIMHoiLz4KICA8cGF0aCBmaWxsPSIjZmZmIiBkPSJNMCAxNjBoNjQwdjE2MEgweiIvPgogIDxwYXRoIGZpbGw9IiMxMjg4MDciIGQ9Ik0wIDMyMGg2NDB2MTYwSDB6Ii8+CiAgPGcgdHJhbnNmb3JtPSJtYXRyaXgoMy4yIDAgMCAzLjIgMzIwIDI0MCkiPgogICAgPGNpcmNsZSByPSIyMCIgZmlsbD0iIzAwOCIvPgogICAgPGNpcmNsZSByPSIxNy41IiBmaWxsPSIjZmZmIi8+CiAgICA8Y2lyY2xlIHI9IjMuNSIgZmlsbD0iIzAwOCIvPgogICAgPGcgaWQ9ImluLWQiPgogICAgICA8ZyBpZD0iaW4tYyI+CiAgICAgICAgPGcgaWQ9ImluLWIiPgogICAgICAgICAgPGcgaWQ9ImluLWEiIGZpbGw9IiMwMDgiPgogICAgICAgICAgICA8Y2lyY2xlIHI9Ii45IiB0cmFuc2Zvcm09InJvdGF0ZSg3LjUgLTguOCAxMzMuNSkiLz4KICAgICAgICAgICAgPHBhdGggZD0iTTAgMTcuNS42IDcgMCAybC0uNiA1eiIvPgogICAgICAgICAgPC9nPgogICAgICAgICAgPHVzZSB4bGluazpocmVmPSIjaW4tYSIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdHJhbnNmb3JtPSJyb3RhdGUoMTUpIi8+CiAgICAgICAgPC9nPgogICAgICAgIDx1c2UgeGxpbms6aHJlZj0iI2luLWIiIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHRyYW5zZm9ybT0icm90YXRlKDMwKSIvPgogICAgICA8L2c+CiAgICAgIDx1c2UgeGxpbms6aHJlZj0iI2luLWMiIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHRyYW5zZm9ybT0icm90YXRlKDYwKSIvPgogICAgPC9nPgogICAgPHVzZSB4bGluazpocmVmPSIjaW4tZCIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdHJhbnNmb3JtPSJyb3RhdGUoMTIwKSIvPgogICAgPHVzZSB4bGluazpocmVmPSIjaW4tZCIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdHJhbnNmb3JtPSJyb3RhdGUoLTEyMCkiLz4KICA8L2c+Cjwvc3ZnPgo=", "india": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQ4MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgaWQ9ImZsYWctaWNvbnMtaW4iIHZpZXdCb3g9IjAgMCA2NDAgNDgwIj4KICA8cGF0aCBmaWxsPSIjZjkzIiBkPSJNMCAwaDY0MHYxNjBIMHoiLz4KICA8cGF0aCBmaWxsPSIjZmZmIiBkPSJNMCAxNjBoNjQwdjE2MEgweiIvPgogIDxwYXRoIGZpbGw9IiMxMjg4MDciIGQ9Ik0wIDMyMGg2NDB2MTYwSDB6Ii8+CiAgPGcgdHJhbnNmb3JtPSJtYXRyaXgoMy4yIDAgMCAzLjIgMzIwIDI0MCkiPgogICAgPGNpcmNsZSByPSIyMCIgZmlsbD0iIzAwOCIvPgogICAgPGNpcmNsZSByPSIxNy41IiBmaWxsPSIjZmZmIi8+CiAgICA8Y2lyY2xlIHI9IjMuNSIgZmlsbD0iIzAwOCIvPgogICAgPGcgaWQ9ImluLWQiPgogICAgICA8ZyBpZD0iaW4tYyI+CiAgICAgICAgPGcgaWQ9ImluLWIiPgogICAgICAgICAgPGcgaWQ9ImluLWEiIGZpbGw9IiMwMDgiPgogICAgICAgICAgICA8Y2lyY2xlIHI9Ii45IiB0cmFuc2Zvcm09InJvdGF0ZSg3LjUgLTguOCAxMzMuNSkiLz4KICAgICAgICAgICAgPHBhdGggZD0iTTAgMTcuNS42IDcgMCAybC0uNiA1eiIvPgogICAgICAgICAgPC9nPgogICAgICAgICAgPHVzZSB4bGluazpocmVmPSIjaW4tYSIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdHJhbnNmb3JtPSJyb3RhdGUoMTUpIi8+CiAgICAgICAgPC9nPgogICAgICAgIDx1c2UgeGxpbms6aHJlZj0iI2luLWIiIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHRyYW5zZm9ybT0icm90YXRlKDMwKSIvPgogICAgICA8L2c+CiAgICAgIDx1c2UgeGxpbms6aHJlZj0iI2luLWMiIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHRyYW5zZm9ybT0icm90YXRlKDYwKSIvPgogICAgPC9nPgogICAgPHVzZSB4bGluazpocmVmPSIjaW4tZCIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdHJhbnNmb3JtPSJyb3RhdGUoMTIwKSIvPgogICAgPHVzZSB4bGluazpocmVmPSIjaW4tZCIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdHJhbnNmb3JtPSJyb3RhdGUoLTEyMCkiLz4KICA8L2c+Cjwvc3ZnPgo=", "pakistan": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQ4MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBpZD0iZmxhZy1pY29ucy1wayIgdmlld0JveD0iMCAwIDY0MCA0ODAiPgogIDxkZWZzPgogICAgPGNsaXBQYXRoIGlkPSJway1hIj4KICAgICAgPHBhdGggZmlsbC1vcGFjaXR5PSIuNyIgZD0iTS01Mi4zIDBoNjgyLjZ2NTEySC01Mi4zeiIvPgogICAgPC9jbGlwUGF0aD4KICA8L2RlZnM+CiAgPGcgZmlsbC1ydWxlPSJldmVub2RkIiBzdHJva2Utd2lkdGg9IjFwdCIgY2xpcC1wYXRoPSJ1cmwoI3BrLWEpIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0OSlzY2FsZSguOTM3NSkiPgogICAgPHBhdGggZmlsbD0iIzBjNTkwYiIgZD0iTS05NSAwaDc2OHY1MTJILTk1eiIvPgogICAgPHBhdGggZmlsbD0iI2ZmZiIgZD0iTS05NSAwSDk3LjV2NTEySC05NXoiLz4KICAgIDxnIGZpbGw9IiNmZmYiPgogICAgICA8cGF0aCBkPSJtNDAzLjcgMjI1LjQtMzEuMi02LjYtMTYuNCAyNy4zLTMuNC0zMS42LTMxLTcuMiAyOS0xMy0yLjctMzEuNyAyMS40IDIzLjYgMjkuMy0xMi40LTE1LjkgMjcuNiAyMSAyNHoiLz4KICAgICAgPHBhdGggZD0iTTQxNS40IDMwNmExMjEuMiAxMjEuMiAwIDAgMS0xNjEuMyA1OS40IDEyMi4xIDEyMi4xIDAgMCAxLTU5LjUtMTYyLjFBMTE4LjYgMTE4LjYgMCAwIDEgMjY2IDEzOWExNTYuMiAxNTYuMiAwIDAgMC0xMS44IDEwLjlBMTEyLjMgMTEyLjMgMCAwIDAgNDE1LjUgMzA2eiIvPgogICAgPC9nPgogIDwvZz4KPC9zdmc+Cg==", "bangladesh": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQ4MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBpZD0iZmxhZy1pY29ucy1iZCIgdmlld0JveD0iMCAwIDY0MCA0ODAiPgogIDxwYXRoIGZpbGw9IiMwMDZhNGUiIGQ9Ik0wIDBoNjQwdjQ4MEgweiIvPgogIDxjaXJjbGUgY3g9IjI4MCIgY3k9IjI0MCIgcj0iMTYwIiBmaWxsPSIjZjQyYTQxIi8+Cjwvc3ZnPgo=", "turkey": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQ4MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBpZD0iZmxhZy1pY29ucy10ciIgdmlld0JveD0iMCAwIDY0MCA0ODAiPgogIDxnIGZpbGwtcnVsZT0iZXZlbm9kZCI+CiAgICA8cGF0aCBmaWxsPSIjZTMwYTE3IiBkPSJNMCAwaDY0MHY0ODBIMHoiLz4KICAgIDxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik00MDcgMjQ3LjVjMCA2Ni4yLTU0LjYgMTE5LjktMTIyIDExOS45cy0xMjItNTMuNy0xMjItMTIwIDU0LjYtMTE5LjggMTIyLTExOS44IDEyMiA1My43IDEyMiAxMTkuOSIvPgogICAgPHBhdGggZmlsbD0iI2UzMGExNyIgZD0iTTQxMyAyNDcuNWMwIDUzLTQzLjYgOTUuOS05Ny41IDk1LjlzLTk3LjYtNDMtOTcuNi05NiA0My43LTk1LjggOTcuNi05NS44IDk3LjYgNDIuOSA5Ny42IDk1Ljl6Ii8+CiAgICA8cGF0aCBmaWxsPSIjZmZmIiBkPSJtNDMwLjcgMTkxLjUtMSA0NC4zLTQxLjMgMTEuMiA0MC44IDE0LjUtMSA0MC43IDI2LjUtMzEuOCA0MC4yIDE0LTIzLjItMzQuMSAyOC4zLTMzLjktNDMuNSAxMi0yNS44LTM3eiIvPgogIDwvZz4KPC9zdmc+Cg==", "usa": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQ4MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBpZD0iZmxhZy1pY29ucy11cyIgdmlld0JveD0iMCAwIDY0MCA0ODAiPgogIDxwYXRoIGZpbGw9IiNiZDNkNDQiIGQ9Ik0wIDBoNjQwdjQ4MEgwIi8+CiAgPHBhdGggc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjM3IiBkPSJNMCA1NS4zaDY0ME0wIDEyOWg2NDBNMCAyMDNoNjQwTTAgMjc3aDY0ME0wIDM1MWg2NDBNMCA0MjVoNjQwIi8+CiAgPHBhdGggZmlsbD0iIzE5MmY1ZCIgZD0iTTAgMGgzNjQuOHYyNTguNUgwIi8+CiAgPG1hcmtlciBpZD0idXMtYSIgbWFya2VySGVpZ2h0PSIzMCIgbWFya2VyV2lkdGg9IjMwIj4KICAgIDxwYXRoIGZpbGw9IiNmZmYiIGQ9Im0xNCAwIDkgMjdMMCAxMGgyOEw1IDI3eiIvPgogIDwvbWFya2VyPgogIDxwYXRoIGZpbGw9Im5vbmUiIG1hcmtlci1taWQ9InVybCgjdXMtYSkiIGQ9Im0wIDAgMTYgMTFoNjEgNjEgNjEgNjEgNjBMNDcgMzdoNjEgNjEgNjAgNjFMMTYgNjNoNjEgNjEgNjEgNjEgNjBMNDcgODloNjEgNjEgNjAgNjFMMTYgMTE1aDYxIDYxIDYxIDYxIDYwTDQ3IDE0MWg2MSA2MSA2MCA2MUwxNiAxNjZoNjEgNjEgNjEgNjEgNjBMNDcgMTkyaDYxIDYxIDYwIDYxTDE2IDIxOGg2MSA2MSA2MSA2MSA2MHoiLz4KPC9zdmc+Cg=="};
+if(FLAGS[f]){var ic=w.querySelector('.ico'),fc=document.createElement('canvas'),g=fc.getContext('2d'),im=new Image(),ft=0;fc.width=520;fc.height=400;fc.className='flag';ic.textContent='';ic.className='flagbox';ic.appendChild(fc);
+im.onload=function wave(){if(!w.isConnected)return;ft+=.11;g.clearRect(0,0,520,400);for(var i=0;i<480;i+=2){var u=i/480,ph=u*8-ft,dy=Math.sin(ph)*16*u,sh=Math.cos(ph)*.28*Math.min(1,u*3);
+g.drawImage(im,i*im.width/480,0,2*im.width/480,im.height,20+i,20+dy,2.6,360);g.fillStyle=sh>0?'rgba(255,255,255,'+sh*.6+')':'rgba(0,0,0,'+(-sh)+')';g.fillRect(20+i,20+dy,2,360)}requestAnimationFrame(wave)};im.src=FLAGS[f]}
+var c=w.querySelector('canvas:not(.flag)'),x=c.getContext('2d'),W=innerWidth,H=innerHeight,fx=t[6],col=t[7],P=[],n=0,live=true;c.width=W;c.height=H;
+function any(){return col[Math.random()*col.length|0]}
+function burst(){var px=Math.random()*W,py=H*(.08+Math.random()*.8),cl=any(),pw=fx==='powder';if(!pw)py*=.55;for(var i=0;i<(pw?40:56);i++){var a=Math.random()*6.283,v=(pw?1:2)+Math.random()*(pw?5:4);P.push({x:px,y:py,dx:Math.cos(a)*v,dy:Math.sin(a)*v,a:1,c:cl,r:pw?6+Math.random()*18:2.2})}}
+var bursty=fx==='fire'||fx==='powder';
+if(bursty){burst();burst()}else for(var i=0;i<(fx==='stars'?70:fx==='snow'?150:90);i++)P.push({x:Math.random()*W,y:Math.random()*H,dx:Math.random()-.5,dy:fx==='stars'?0:.8+Math.random()*2.2,a:1,c:any(),r:2+Math.random()*4,p:Math.random()*6.3});
+function draw(){if(!live)return;n++;x.clearRect(0,0,W,H);
+if(bursty&&n%(fx==='powder'?14:22)===0)burst();
+P.forEach(function(p){x.fillStyle=x.strokeStyle=p.c;
+if(bursty){p.x+=p.dx;p.y+=p.dy;p.dx*=.955;p.dy=p.dy*.955+(fx==='fire'?.05:.02);p.a-=fx==='fire'?.016:.009;if(p.a<=0)return;x.globalAlpha=p.a*(fx==='powder'?.55:1);x.beginPath();
+if(fx==='fire'){x.lineWidth=p.r;x.moveTo(p.x,p.y);x.lineTo(p.x-p.dx*3,p.y-p.dy*3);x.stroke()}else{x.arc(p.x,p.y,p.r*(1.4-p.a*.4),0,6.3);x.fill()}return}
+p.x+=p.dx+(fx==='stars'?0:Math.sin(n/30+p.p));p.y+=p.dy;if(p.y>H+10){p.y=-10;p.x=Math.random()*W}x.save();x.translate(p.x,p.y);
+if(fx==='stars'){x.globalAlpha=.25+.75*Math.abs(Math.sin(n/22+p.p));x.beginPath();for(var j=0;j<8;j++){var r=j%2?p.r*.35:p.r*1.4,a=j*.785;x.lineTo(Math.cos(a)*r,Math.sin(a)*r)}x.fill()}
+else if(fx==='snow'){x.globalAlpha=.8;x.beginPath();x.arc(0,0,p.r*.6,0,6.3);x.fill()}
+else{x.rotate(n/25+p.p);x.globalAlpha=.9;if(fx==='petals'){x.beginPath();x.ellipse(0,0,p.r*2,p.r,0,0,6.3);x.fill()}else x.fillRect(-p.r,-p.r*1.6*Math.abs(Math.sin(n/15+p.p)),p.r*1.6,p.r*3*Math.abs(Math.sin(n/15+p.p))+1)}x.restore()});
+if(bursty)P=P.filter(function(p){return p.a>0});x.globalAlpha=1;requestAnimationFrame(draw)}
+draw();function close(){w.classList.add('out');setTimeout(function(){live=false;w.remove()},650)}w.onclick=close;setTimeout(close,3000)})();</script>
+
+<script>(function(){if(document.documentElement.dataset.mode!=='rain'||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var c=document.createElement('canvas');c.id='rainfx';c.setAttribute('aria-hidden','true');document.body.appendChild(c);var x=c.getContext('2d'),W,H,P=[],S=[],n=0;
+function mk(y){var z=Math.random();return{x:Math.random()*(W+120),y:y,z:z}}
+function size(){var d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);P=[];for(var i=0,m=W<700?150:W<1100?230:340;i<m;i++)P.push(mk(Math.random()*H))}
+function tick(){x.clearRect(0,0,W,H);x.strokeStyle='#bfe3f5';P.forEach(function(p,i){p.y+=11+p.z*12;p.x-=2+p.z*2;x.globalAlpha=.15+p.z*.4;x.lineWidth=.6+p.z;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(p.x+3+p.z*2,p.y-16-p.z*18);x.stroke();
+if(p.y>H-4-p.z*20){S.push({x:p.x,y:p.y,a:.6});P[i]=mk(-20)}});
+S=S.filter(function(s){s.a-=.04;if(s.a<=0)return false;x.globalAlpha=s.a;x.lineWidth=1;x.beginPath();x.ellipse(s.x,s.y,(.7-s.a)*18,(.7-s.a)*5,0,0,6.3);x.stroke();return true});
+if(++n%420<8){x.globalAlpha=.05;x.fillStyle='#dff0ff';x.fillRect(0,0,W,H)}requestAnimationFrame(tick)}
+var lw=innerWidth;addEventListener('resize',function(){if(innerWidth!==lw){lw=innerWidth;size()}});size();tick()})();</script>
 </body>
 </html>
